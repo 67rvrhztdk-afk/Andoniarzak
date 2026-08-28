@@ -1,0 +1,11 @@
+{
+  "name": "study-mate-bdd",
+  "version": "1.0.0",
+  "description": "Actividad BDD - Cucumber (tutorial + calculadora) para la app Study Mate",
+  "scripts": {
+    "test": "cucumber-js"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0"
+  }
+}
