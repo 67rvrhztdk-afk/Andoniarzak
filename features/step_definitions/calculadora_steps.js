@@ -15,6 +15,10 @@ When('resto el segundo valor del primero', function () {
   this.resultado = calculadora.restar(this.valorA, this.valorB);
 });
 
+When('multiplico los dos valores', function () {
+  this.resultado = calculadora.multiplicar(this.valorA, this.valorB);
+});
+
 Then('el resultado debe ser {int}', function (resultadoEsperado) {
   assert.strictEqual(this.resultado, resultadoEsperado);
 });
