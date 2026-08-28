@@ -1,4 +1,4 @@
-// Implementacion de la calculadora - se ira completando siguiendo el ciclo BDD (red-green-refactor)
+// Implementacion de la calculadora - completada siguiendo el ciclo BDD (red-green-refactor)
 
 function sumar(a, b) {
   return a + b;
@@ -12,4 +12,11 @@ function multiplicar(a, b) {
   return a * b;
 }
 
-module.exports = { sumar, restar, multiplicar };
+function dividir(a, b) {
+  if (b === 0) {
+    throw new Error('No se puede dividir entre cero');
+  }
+  return a / b;
+}
+
+module.exports = { sumar, restar, multiplicar, dividir };
