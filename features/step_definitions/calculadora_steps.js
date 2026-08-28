@@ -11,6 +11,10 @@ When('sumo los dos valores', function () {
   this.resultado = calculadora.sumar(this.valorA, this.valorB);
 });
 
+When('resto el segundo valor del primero', function () {
+  this.resultado = calculadora.restar(this.valorA, this.valorB);
+});
+
 Then('el resultado debe ser {int}', function (resultadoEsperado) {
   assert.strictEqual(this.resultado, resultadoEsperado);
 });
