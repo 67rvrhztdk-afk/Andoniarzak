@@ -19,6 +19,10 @@ When('multiplico los dos valores', function () {
   this.resultado = calculadora.multiplicar(this.valorA, this.valorB);
 });
 
+When('divido el primer valor entre el segundo', function () {
+  this.resultado = calculadora.dividir(this.valorA, this.valorB);
+});
+
 Then('el resultado debe ser {int}', function (resultadoEsperado) {
   assert.strictEqual(this.resultado, resultadoEsperado);
 });
